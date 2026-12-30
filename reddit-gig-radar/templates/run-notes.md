@@ -1,0 +1,8 @@
+- **Screenshots processed:** {{n}} of {{expected}} - {{filenames or "none yet"}}. Unreadable / cut-off: {{...}}
+- **Communities:** {{total}} in communities.csv = {{captured}} captured + {{candidate}} candidate (+ {{verified}} verified). New names from this batch: {{...}}
+- **Community activity check (Phase 5, old.reddit `/new/` listings, logged-in account, read-only, {{window}}):** {{checked}} of {{total}} subreddits checked on their latest 25 posts ({{posts}} posts sampled from {{accessible}} accessible subs; HTTP 429: {{none / n}}). Results: active-hiring {{n}} | some-hiring {{n}} | no-hiring {{n}} | inactive {{n}} | inaccessible {{n}}. Priority changes: {{promoted/demoted ...}}. Snapshots in `community_scan/`, report in `community_activity.md`. (Omit or say "not run" when Phase 5 was skipped.)
+- **Searches this batch:** {{used}} of {{budget}} budget - {{engines}}; blocked: {{...}}; still queued: {{...}}. See searches.log.
+- **Raw hits:** {{n}} rows ({{new}} new this batch); crossposts merged: {{n}}; removed/closed posts: {{...}}
+- **Screening:** {{INCLUDE}} INCLUDE, {{MAYBE}} MAYBE, {{EXCLUDE}} EXCLUDE. India fit (INCLUDE+MAYBE): {{n}}/{{n}} ({{pct}}%).
+- **Gap to target:** {{target - INCLUDE}} INCLUDE leads short. Next move: {{...}}
+- **Note for replying:** many gig boards auto-remove posts/comments from new or low-karma accounts - use an established account and follow each subreddit's rules; never pay to apply.

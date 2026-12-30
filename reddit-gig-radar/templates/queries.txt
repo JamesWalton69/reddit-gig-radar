@@ -1,0 +1,24 @@
+# reddit-gig-radar - starter query batch (12 queries, active priority-A communities first)
+# one query per line; lines starting with # are ignored
+# format: site:reddit.com/r/<sub> <gig keywords> <india/remote keywords>
+# swap in the user's captured communities from communities.csv before running;
+# after Phase 5 (activity check), start with active-hiring / some-hiring priority-A/B subs.
+site:reddit.com/r/beermoneyindia hiring paid remote
+site:reddit.com/r/forhire "[Hiring]" India remote
+site:reddit.com/r/FreelanceIndia hiring paid remote
+site:reddit.com/r/IndianSideHustle hiring paid remote
+site:reddit.com/r/sidehustleIndia hiring paid remote
+site:reddit.com/r/SideHustlesIndia hiring paid remote
+site:reddit.com/r/slavelabour "[Task]" India remote paid
+site:reddit.com/r/workonlineindia hiring paid
+site:reddit.com/r/hiring "[India]" remote part time
+site:reddit.com/r/DoneDirtCheap "[Task]" India remote paid
+site:reddit.com/r/HireaWriter hiring paid remote
+site:reddit.com/r/gameDevClassifieds "[Paid]" remote paid
+# next batch (other active priority A/B communities, after the 12 above):
+# site:reddit.com/r/indiajobs remote paid part time
+# site:reddit.com/r/Freelancers hiring paid remote India
+# site:reddit.com/r/copywriting "[JOB POSTING]" paid remote
+# site:reddit.com/r/VoiceActing "[PAID]" remote
+# site:reddit.com/r/HungryArtists "[Hiring]" paid
+# site:reddit.com/r/PhotoshopRequest "[Paid]" tip
